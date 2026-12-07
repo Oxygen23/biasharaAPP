@@ -1,10 +1,13 @@
-   [project]
-   name = "biashara"
-   version = "1.0.0"
-   description = "Mfumo wa Faida na Hasara"
-   requires-python = ">=3.10"
-   dependencies = ["flet"]
+[project]
+name = "biashara"
+version = "1.0.0"
+description = "Mfumo wa Faida na Hasara"
+requires-python = ">=3.10"
+dependencies = ["flet"]
 
-   [tool.flet]
-   product = "Biashara"
-   org = "com.oxygen"
+[tool.flet]
+product = "Biashara"
+org = "com.oxygen"
+
+[tool.flet.app]
+module = "biashara_app"
